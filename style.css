@@ -1,1 +1,196 @@
+/* Estilos básicos do projeto Black Clover */
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background-color: #f5f5f2;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+header {
+    background-color: #17251c;
+    padding: 18px 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #b9df91;
+}
+
+a:focus-visible {
+    outline: 3px solid #e6c84f;
+    outline-offset: 4px;
+}
+
+.hero {
+    background-color: #243b2c;
+    color: #ffffff;
+    padding: 55px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 35px;
+}
+
+.hero-text {
+    max-width: 470px;
+}
+
+.tag {
+    color: #c6e5a7;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+h1 {
+    font-size: 48px;
+    line-height: 1.1;
+    margin: 12px 0;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero img {
+    width: 42%;
+    max-width: 390px;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: #c6e5a7;
+    color: #17251c;
+    padding: 10px 18px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: #ffffff;
+}
+
+.secao {
+    padding-top: 45px;
+    padding-bottom: 45px;
+}
+
+h2 {
+    color: #243b2c;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.personagens {
+    background-color: #e8eee5;
+}
+
+.cards {
+    display: flex;
+    gap: 18px;
+    margin-top: 20px;
+}
+
+.card {
+    flex: 1;
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 7px;
+    border: 1px solid #d5dfd1;
+}
+
+.card h3 {
+    color: #2d5639;
+    margin-bottom: 8px;
+}
+
+.curiosidades {
+    padding-left: 22px;
+}
+
+.curiosidades li {
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: #17251c;
+    color: #ffffff;
+    text-align: center;
+    padding: 22px 15px;
+    font-size: 14px;
+}
+
+/* Ajustes para telas menores */
+
+@media (max-width: 700px) {
+    nav,
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .hero img {
+        width: 85%;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
