@@ -1,4 +1,3 @@
-
 # 🍀 Projeto Final — Black Clover
 
 **Desenvolvido por:** Adiel dos Santos Abreu  
